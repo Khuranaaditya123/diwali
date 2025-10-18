@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎆 KEC ENGINEERS | KTC Diwali Wishes 🎇</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<style>
+:root {
+  --bg1: #0b0326;
+  --bg2: #1a103a;
+  --gold: #ffd700;
+  --orange: #ff7b00;
+  --soft: #fff9e6;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{
+  width:100%;height:100%;
+  font-family:'Poppins',sans-serif;
+  background: radial-gradient(circle at top,#18093e 0%,#0a031f 90%);
+  color:var(--soft);
+  overflow-x:hidden;
+}
+.stage{
+  width:100%;min-height:100vh;
+  display:flex;justify-content:center;align-items:center;
+  padding:1rem;position:relative;
+}
+.card{
+  width:100%;max-width:1080px;
+  background:rgba(255,255,255,0.04);
+  backdrop-filter:blur(16px);
+  border-radius:20px;
+  box-shadow:0 0 50px rgba(255,215,0,0.2);
+  padding:1.5rem 2rem;
+  position:relative;
+  overflow:hidden;
+}
+.logo{
+  width:50px;height:50px;
+  border-radius:50%;
+  background: radial-gradient(circle,var(--gold),var(--orange));
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1.2rem;color:#201134;
+  box-shadow:0 0 25px rgba(255,190,30,0.8);
+}
+.branding-text{
+  font-size:1.3rem;font-weight:600;
+}
+.controls{
+  display:flex;gap:10px;flex-wrap:wrap;
+}
+input[type="text"]{
+  padding:10px 14px;border:none;border-radius:999px;
+  background:rgba(255,255,255,0.1);color:#fff;
+  width:180px;font-size:1rem;outline:none;
+}
+.btn{
+  border:none;cursor:pointer;
+  border-radius:999px;
+  padding:10px 18px;
+  font-weight:600;
+  transition:0.3s;
+  box-shadow:0 0 15px rgba(255,200,50,0.3);
+}
+.btn.primary{
+  background:linear-gradient(90deg,var(--gold),var(--orange));
+  color:#201134;
+}
+.btn.secondary{
+  background:transparent;
+  color:var(--soft);
+  border:1px solid rgba(255,255,255,0.2);
+}
+.btn:hover{transform:scale(1.06);}
+.main{display:flex;flex-wrap:wrap;gap:25px;margin-top:1rem;}
+.left{flex:1;min-width:280px;}
+.title{
+  font-size:2.3rem;font-weight:700;
+  color:var(--gold);
+  text-shadow:0 4px 20px rgba(255,200,60,0.4);
+}
+.subtitle{opacity:0.85;margin-top:8px;}
+.special{margin-top:20px;line-height:1.6;font-size:1rem;}
+.visual{
+  flex:1;min-width:280px;max-width:420px;
+}
+.scene{
+  width:100%;height:320px;position:relative;
+  border-radius:14px;overflow:hidden;
+  border:1px solid rgba(255,255,255,0.1);
+  background:linear-gradient(180deg,rgba(255,255,255,0.04),rgba(0,0,0,0.15));
+}
+.diyas-row{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);
+  display:flex;gap:12px;z-index:5;}
+.diya-svg{width:60px;height:60px;filter:drop-shadow(0 0 20px rgba(255,180,60,0.4));}
+.flame{transform-origin:50% 70%;}
+.footer{
+  margin-top:1rem;display:flex;justify-content:space-between;
+  flex-wrap:wrap;font-size:0.9rem;opacity:0.8;
+}
+#fxCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;}
+@media(max-width:720px){
+  .main{flex-direction:column-reverse;}
+  .scene{height:240px;}
+}
+/* 🌟 Perfect Mobile Responsiveness */
+@media (max-width: 720px) {
+  .stage {
+    padding: 0.8rem;
+  }
+
+  .card {
+    padding: 1rem;
+    width: 95%;
+    overflow-wrap: break-word; /* Prevent text overflow */
+    word-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .main {
+    flex-direction: column-reverse;
+    text-align: center;
+    align-items: center;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+  }
+
+  .special {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-top: 0.8rem;
+  }
+
+  .visual {
+    max-width: 100%;
+  }
+
+  .scene {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+  }
+
+  #fxCanvas {
+    transform: scale(0.7);
+    transform-origin: center;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    margin-top: 0.8rem;
+  }
+
+  input[type="text"],
+  .btn {
+    width: 100%;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .logo {
+    width: 42px;
+    height: 42px;
+    font-size: 0.9rem;
+  }
+
+  .branding-text {
+    font-size: 0.9rem;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    font-size: 0.8rem;
+    gap: 4px;
+  }
+}
+/* 📱 Final Mobile Fix — no overflow, perfect wrapping */
+@media (max-width: 480px) {
+  html, body {
+    overflow-x: hidden !important;
+  }
+
+  .stage {
+    padding: 0.8rem;
+  }
+
+  .card {
+    width: 92%;
+    padding: 1rem;
+    margin: 0 auto;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .main {
+    flex-direction: column-reverse !important;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .left, .visual {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+  }
+
+  .title {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal !important;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .subtitle,
+  .special {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    white-space: normal !important;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .scene {
+    width: 100% !important;
+    height: 200px;
+    border-radius: 10px;
+  }
+
+  #fxCanvas {
+    transform: scale(0.7);
+    transform-origin: center;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    font-size: 0.8rem;
+  }
+}
+
+
+
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="card">
+    <div class="top-row" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <div class="logo">KTC</div>
+        <div>
+          <div class="branding-text">KEC ENGINEERS</div>
+          <div style="opacity:0.7;font-size:0.85rem;">Spreading Light with KTC Quality</div>
+        </div>
+      </div>
+      <div class="controls">
+        <input type="text" id="nameInput" placeholder="Enter Supplier Name">
+        <button class="btn primary" id="sendBtn">✨ Send Greeting</button>
+        <button class="btn secondary" id="lightBtn">🪔 Light Diya</button>
+        <button class="btn secondary" id="musicBtn">🎵 Play</button>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="left">
+        <div class="title" id="title">Happy Diwali from KEC ENGINEERS ✨</div>
+        <div class="subtitle">Celebrating the spirit of partnership and success</div>
+        <div class="special">
+          <span id="typedLine">Click "Send Greeting" to begin the Diwali magic!</span>
+          <svg id="handwritingSVG" width="500" height="60"><path id="handPath" fill="none" stroke="gold" stroke-width="1.6"></path></svg>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="scene" id="scene">
+          <canvas id="fxCanvas"></canvas>
+          <div class="diyas-row">
+            <svg class="diya-svg" viewBox="0 0 64 64">
+              <ellipse cx="32" cy="44" rx="26" ry="9" fill="#3a2a1c"/>
+              <path d="M18 44c0 7 14 12 14 12s14-5 14-12" fill="#6a3d1b"></path>
+              <g class="flame">
+                <path d="M32 16c4 4 4 10 0 14-4-4-4-10 0-14z" fill="#ffe082"></path>
+                <path d="M32 18c2 2 2 5 0 7-2-2-2-5 0-7z" fill="#fff9c4"></path>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>Tip: Tap anywhere to create fireworks 🎆</div>
+      <div>© 2025 KEC ENGINEERS | Brand: KTC</div>
+    </div>
+  </div>
+</div>
+
+<audio id="bgAudio" loop preload="auto">
+  <source src="https://cdn.pixabay.com/download/audio/2023/11/02/audio_3a90a2bdcc.mp3?filename=happy-festival-11229.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// Elements
+const nameInput=document.getElementById('nameInput');
+const sendBtn=document.getElementById('sendBtn');
+const lightBtn=document.getElementById('lightBtn');
+const musicBtn=document.getElementById('musicBtn');
+const typedLine=document.getElementById('typedLine');
+const handPath=document.getElementById('handPath');
+const fxCanvas=document.getElementById('fxCanvas');
+const scene=document.getElementById('scene');
+const bgAudio=document.getElementById('bgAudio');
+let audioPlaying=false;
+
+// Canvas Setup
+function resizeCanvas(){fxCanvas.width=scene.clientWidth;fxCanvas.height=scene.clientHeight;}
+resizeCanvas();window.addEventListener('resize',resizeCanvas);
+const ctx=fxCanvas.getContext('2d');
+
+// Typing Effect
+function typeText(text,el,speed=40){
+  el.textContent='';let i=0;
+  return new Promise(r=>{
+    const t=setInterval(()=>{
+      el.textContent+=text[i]||'';i++;
+      if(i>=text.length){clearInterval(t);r();}
+    },speed);
+  });
+}
+
+// Reveal Greeting
+async function revealGreeting(name){
+  sendBtn.disabled=true;nameInput.disabled=true;
+  const person=name.trim()||"Our Valued Partner";
+  await typeText(`Dear ${person},`,typedLine,40);
+  await new Promise(r=>setTimeout(r,400));
+  const wish=`As the festival of lights brightens every corner of life, KEC ENGINEERS (Brand: KTC) thanks you for your continuous trust and partnership. 
+May this Diwali illuminate new opportunities, prosperity, and growth for you and your family. 🌟`;
+  await typeText(wish,typedLine,28);
+  handPath.setAttribute('d',`M10 40 q100 -20 200 0 q100 20 200 0`);
+  handPath.style.strokeDasharray="1000";
+  handPath.style.strokeDashoffset="1000";
+  handPath.style.transition="stroke-dashoffset 3s ease";
+  requestAnimationFrame(()=>handPath.style.strokeDashoffset="0");
+  setTimeout(()=>{explodeCenter();},1000);
+  setTimeout(()=>{sendBtn.disabled=false;nameInput.disabled=false;},2500);
+}
+
+// Fireworks
+let fireworks=[];
+function rand(min,max){return Math.random()*(max-min)+min;}
+function explodeCenter(){
+  const cx=fxCanvas.width/2,cy=fxCanvas.height/2;
+  for(let i=0;i<120;i++){
+    fireworks.push({x:cx,y:cy,vx:Math.cos(i/120*Math.PI*2)*rand(1.5,7),
+    vy:Math.sin(i/120*Math.PI*2)*rand(1.5,7),
+    r:rand(1.2,3.2),life:70,color:`hsl(${Math.random()*60+20},100%,60%)`});
+  }
+}
+function fxLoop(){
+  ctx.clearRect(0,0,fxCanvas.width,fxCanvas.height);
+  for(let i=fireworks.length-1;i>=0;i--){
+    const f=fireworks[i];
+    f.x+=f.vx;f.y+=f.vy;f.vy+=0.06;f.life--;
+    ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);
+    ctx.fillStyle=f.color;ctx.globalAlpha=f.life/80;
+    ctx.fill();ctx.globalAlpha=1;
+    if(f.life<=0)fireworks.splice(i,1);
+  }
+  requestAnimationFrame(fxLoop);
+}
+fxLoop();
+
+// Interactions
+scene.addEventListener('click',explodeCenter);
+lightBtn.addEventListener('click',explodeCenter);
+sendBtn.addEventListener('click',()=>revealGreeting(nameInput.value));
+musicBtn.addEventListener('click',()=>{
+  if(!audioPlaying){bgAudio.play();musicBtn.textContent='⏸ Pause';audioPlaying=true;}
+  else{bgAudio.pause();musicBtn.textContent='🎵 Play';audioPlaying=false;}
+});
+gsap.to('.flame',{scale:1.08,duration:0.9,yoyo:true,repeat:-1,ease:'sine.inOut'});
+</script>
+</body>
+</html>
